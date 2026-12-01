@@ -1,0 +1,16 @@
+{
+  "name": "subapi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local OpenAI-compatible gateway for Codex and Claude Code CLIs",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --env-file-if-exists=.env --watch src/index.js",
+    "test": "node --test test/*.test.js",
+    "doctor": "node --env-file-if-exists=.env scripts/doctor.js",
+    "smoke": "node --env-file-if-exists=.env scripts/smoke.js",
+    "tunnel": "node --env-file-if-exists=.env scripts/tunnel.js"
+  }
+}

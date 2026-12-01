@@ -1,0 +1,4 @@
+{
+  "local-fast": { "provider": "claude", "model": "sonnet" },
+  "local-code": { "provider": "codex" }
+}
